@@ -1,4 +1,4 @@
-[🏠 Home](HOME.md)
+[🏠 Home](https://github.com/alishahbaz/Shift-Left-Security-for-AI-Assisted-Development)
 
 **Principles**
 
