@@ -1,6 +1,6 @@
 # Principle 1: Trust the Outcome, Not Just the Generation
 
-[Home](./README.md) | [Quick Checklist](./Quick-Checklist.md) | [Glossary](./Glossary.md)
+[Home](README.md) | [Quick Checklist](Quick-Checklist.md) | [Glossary](Glossary.md)
 
 ## Simple idea
 
