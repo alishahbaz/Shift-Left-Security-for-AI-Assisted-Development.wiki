@@ -1,0 +1,1 @@
+**Remember:** Secure the outcome, not just the code. — [Quick Checklist](Quick-Checklist.md)
